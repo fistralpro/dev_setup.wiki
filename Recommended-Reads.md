@@ -1,0 +1,15 @@
+# Java
+
+* [https://mkyong.com/](https://mkyong.com/): Searchable examples
+
+# Python  
+
+* [miguelgrinberg](https://blog.miguelgrinberg.com/index): Home of the flask mega tutorial
+
+# HTML/CSS Javascript
+* [https://alistapart.com/](https://alistapart.com/articles/): Great resource for front end  
+
+# Allsorts
+* [https://www.discoverdev.io/](https://www.discoverdev.io/): Curated list of SciTech
+* [https://news.ycombinator.com/](https://news.ycombinator.com/): Hacker news on yCombinator
+
