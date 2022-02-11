@@ -3,7 +3,6 @@
 Currently developing on Windows 10 - this is my current setup (reference implementation)  
 You'll notice a preference for VSCode IDE; this is a performance issue.  Unless an IDE significantly increases my speed in a particular area I would rather learn one well.  Eclipse is the alternative, but it is a resource hog.
 I'd love a mac for performance reasons, but until the M chip has docker support it's not going to happen.
-For 
 
 ## Security
 [Windows Defender](https://www.microsoft.com/en-gb/windows/comprehensive-security):Security Suite  
