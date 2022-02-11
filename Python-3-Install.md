@@ -11,5 +11,22 @@ Open command prompt and test install:
 `py --version` <--- you should see python version listed
 <br />
 
-Alternatively we have python 3.8 on wsl2 so go open up Ubuntu and type:  
+Now Install PIP for windows
+download the get-pip.py  
+`curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`  
+<br />
+install  
+`python get-pip.py`
+<br />
+
+# Python 3.x on WSL2 Ubuntu (20.04)
+Python 3.8 on is on already installed on wsl2 so go open up Ubuntu and type:  
 `python3 --version`
+<br/>
+
+Need to install PIP so first update packages  
+`sudo apt update`  
+`sudo apt install python3-pip`  
+
+we can see the version with  
+`pip -V`
