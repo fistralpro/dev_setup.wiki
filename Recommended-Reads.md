@@ -4,6 +4,7 @@
 
 # Python  
 
+* [python.land](https://python.land/python-tutorial): Beginners guide
 * [miguelgrinberg](https://blog.miguelgrinberg.com/index): Home of the flask mega tutorial
 
 # HTML/CSS Javascript
