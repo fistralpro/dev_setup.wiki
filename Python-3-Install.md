@@ -1,4 +1,5 @@
 # Python 3.x on windows
+### Install Python
 
 Download latest from [here](https://www.python.org/downloads/)  
 <br/>
@@ -11,6 +12,7 @@ Open command prompt and test install:
 `py --version` <--- you should see python version listed
 <br />
 
+### Install PIP
 Now Install PIP for windows
 download the get-pip.py  
 `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`  
@@ -19,14 +21,38 @@ install
 `python get-pip.py`
 <br />
 
+### VirtualEnv 
+For safety lets create a VirtualEnvironment to locally run Python (_sample will be the name of our venv_)  
+`pip install virtualenv`  
+`virtualenv sample`  
+<br/>
+Activate  
+`sample\Scripts\activate.bat`  
+<br/>
+We can upgrade pip
+`python -m pip install --upgrade pip`
+
 # Python 3.x on WSL2 Ubuntu (20.04)
+### Already Installed, Test Version  
 Python 3.8 on is on already installed on wsl2 so go open up Ubuntu and type:  
 `python3 --version`
 <br/>
 
+### Install PIP  
 Need to install PIP so first update packages  
 `sudo apt update`  
 `sudo apt install python3-pip`  
 
 we can see the version with  
-`pip -V`
+`pip -V`  
+### Virtualenv
+For safety lets create a VirtualEnvironment to locally run Python (_sample will be the name of our venv_)    
+`sudo apt install python3.8-venv`  
+`python3 -m venv sample`  
+<br/>
+now let's activate the environment  
+`source sample/bin/activate`  
+<br/>
+We can upgrade pip
+`python -m pip install --upgrade pip`
+
