@@ -18,7 +18,7 @@ download the get-pip.py
 `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`  
 <br />
 install  
-`python get-pip.py`
+`py get-pip.py`
 <br />
 
 ### VirtualEnv 
@@ -30,7 +30,7 @@ Activate
 `sample\Scripts\activate.bat`  
 <br/>
 We can upgrade pip
-`python -m pip install --upgrade pip`
+`py -m pip install --upgrade pip`
 
 # Python 3.x on WSL2 Ubuntu (20.04)
 ### Already Installed, Test Version  
