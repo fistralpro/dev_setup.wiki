@@ -20,6 +20,12 @@ I'd love a mac for performance reasons, but until the M chip has docker support 
 [Spring Boot Extension Pack](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-boot-dev-pack): Collection of extensions for developing  and deploying Spring Boot Application  
 [SonarLint](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode): Security Code analysis and bug alert  
 
+### Python IDE:   
+[VSCode](https://code.visualstudio.com/download)  
+  
+**Suggested Extensions**  
+[Microsoft Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python): Official
+
 ### HTML CSS
 [VSCode](https://code.visualstudio.com/download)  
   
