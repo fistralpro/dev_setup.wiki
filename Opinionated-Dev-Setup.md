@@ -19,12 +19,13 @@ I'd love a mac for performance reasons, but until the M chip has docker support 
 [Java IDE](https://marketplace.visualstudio.com/items?itemName=YouMayCallMeV.vscode-java-saber): Eclipse alike features (e.g. generate getters & setters)  
 [Spring Boot Extension Pack](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-boot-dev-pack): Collection of extensions for developing  and deploying Spring Boot Application  
 [SonarLint](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode): Security Code analysis and bug alert  
-
+[git extensions](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)git
 ### Python IDE:   
 [VSCode](https://code.visualstudio.com/download)  
   
 **Suggested Extensions**  
 [Microsoft Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python): Official
+[git extensions](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)git
 
 ### HTML CSS
 [VSCode](https://code.visualstudio.com/download)  
