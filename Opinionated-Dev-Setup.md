@@ -26,6 +26,7 @@ I'd love a mac for performance reasons, but until the M chip has docker support 
 **Suggested Extensions**  
 [Microsoft Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python): Official  
 [git extensions](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)git  
+[Coverage Gutters](https://marketplace.visualstudio.com/items?itemName=ryanluker.vscode-coverage-gutters)Code coverage  
 
 ### HTML CSS
 [VSCode](https://code.visualstudio.com/download)  
