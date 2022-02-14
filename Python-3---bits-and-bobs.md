@@ -25,3 +25,19 @@ install pytest, coverage and approval
 run the whole tests with  
 `coverage run --branch test_gilded_rose.py; coverage html -d coverage_html`  
 you can then check the coverage in the html file  (amend the *.approved.txt file to match the output - including whitespace)
+
+
+# requirements
+## good
+if no requirements.txt -> make one  
+`pip freeze > requirements.txt`
+
+if requirements.txt -> install it  
+`pip install -r requirements.txt`
+
+## better
+use an module that scans the imports and makes an optimised one  
+`pip install pipreqs`  
+`pipreqs --force --encoding=utf-8 ./ `  <-- --force is optional
+
+ 
