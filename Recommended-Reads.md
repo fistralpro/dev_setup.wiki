@@ -10,7 +10,12 @@
 # HTML/CSS Javascript
 * [https://alistapart.com/](https://alistapart.com/articles/): Great resource for front end  
 
+# Really good Kata 
+* 
+
 # Allsorts
 * [https://www.discoverdev.io/](https://www.discoverdev.io/): Curated list of SciTech
 * [https://news.ycombinator.com/](https://news.ycombinator.com/): Hacker news on yCombinator
+* [https://www.eficode.com/blog](https://www.eficode.com/blog): Software Development
+
 
