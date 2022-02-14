@@ -23,5 +23,5 @@ install pytest, coverage and approval
 `pytest --approvaltests-use-reporter='PythonNative'`  
 
 run the whole tests with  
-`(coverage run --branch test_gilded_rose.py ) -and (coverage html -d coverage_html)`  
+`coverage run --branch test_gilded_rose.py; coverage html -d coverage_html`  
 you can then check the coverage in the html file  (amend the *.approved.txt file to match the output - including whitespace)
