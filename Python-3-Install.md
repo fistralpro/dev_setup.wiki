@@ -32,7 +32,13 @@ Activate
 `sample\Scripts\activate.bat`  
 <br/>
 We can upgrade pip
-`py -m pip install --upgrade pip`
+`py -m pip install --upgrade pip`  
+
+### in vscode  
+To select the appropriate debugger
+ctrl+shift+p    `Python: Select interpreter`  
+
+
 
 # Python 3.x on WSL2 Ubuntu (20.04)
 ### Already Installed, Test Version  
