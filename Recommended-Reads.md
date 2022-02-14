@@ -11,7 +11,7 @@
 * [https://alistapart.com/](https://alistapart.com/articles/): Great resource for front end  
 
 # Really good Kata 
-* 
+* [gilded rose](https://github.com/emilybache/GildedRose-Refactoring-Kata): [youtube solution](https://www.youtube.com/watch?v=zyM2Ep28ED8)
 
 # Allsorts
 * [https://www.discoverdev.io/](https://www.discoverdev.io/): Curated list of SciTech
