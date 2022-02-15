@@ -17,5 +17,6 @@
 * [https://www.discoverdev.io/](https://www.discoverdev.io/): Curated list of SciTech
 * [https://news.ycombinator.com/](https://news.ycombinator.com/): Hacker news on yCombinator
 * [https://www.eficode.com/blog](https://www.eficode.com/blog): Software Development
+* [https://www.thoughtworks.com/radar](https://www.thoughtworks.com/radar): Tech consultancy blogs and stuff
 
 
