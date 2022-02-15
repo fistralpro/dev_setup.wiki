@@ -26,6 +26,9 @@ run the whole tests with
 `coverage run --branch test_gilded_rose.py; coverage html -d coverage_html`  
 you can then check the coverage in the html file  (amend the *.approved.txt file to match the output - including whitespace)  
 
+to overwrite the golden master  
+`Copy-Item .\tests\my_applicationTest.test_update_quality.received.txt .\tests\my_applicationTest.test_update_quality.approved.txt`
+
 Or to generate xml for coverage gutters extension
 `coverage run --branch test/test_gilded_rose.py; coverage xml ` 
 
