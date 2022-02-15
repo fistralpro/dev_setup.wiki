@@ -1,19 +1,25 @@
 * variables are camel_case
 
 # code structure
-`
-\Workspace  
-_\Include  
-_\Libs  
-_\Scripts  
-_\src\my_app  
-______my_app.py  
-_\src\tests  
-______test_my_app.py  
-_\pyenv.cfg  
-_\readme.md  
-_\requirements.txt  
-`
+```
+├─ Workspace  
+|  ├─ Include  
+|  ├─ Libs  
+|  ├─ Scripts  
+|  ├─ src/my_app  
+|  |            └─ my_app.py  
+|  ├─ src/tests
+|  |            └─ test_my_app.py  
+├─ pyenv.cfg  
+├─ readme.md  
+└─ requirements.txt  
+```
+
+to make the src/my_app accessible I add the following to the test file  
+```
+import os, sys  
+sys.path.insert(0, './src/my_app')   #<-- I don't like this
+```
 
 # unittest
 
