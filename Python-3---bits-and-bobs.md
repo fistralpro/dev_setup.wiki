@@ -1,17 +1,19 @@
 * variables are camel_case
 
 # code structure
-\Workspace
-_\Include
-_\Libs
-_\Scripts
-_\src\my_app
-______my_app.py
-_\src\tests
-______test_my_app.py
-_\pyenv.cfg
-_\readme.md
-_\requirements.txt
+`
+\Workspace  
+_\Include  
+_\Libs  
+_\Scripts  
+_\src\my_app  
+______my_app.py  
+_\src\tests  
+______test_my_app.py  
+_\pyenv.cfg  
+_\readme.md  
+_\requirements.txt  
+`
 
 # unittest
 
