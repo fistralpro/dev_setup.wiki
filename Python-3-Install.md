@@ -25,7 +25,7 @@ install
 For safety lets create a VirtualEnvironment to locally run Python (_sample will be the name of our virtualenv_)  
 (we user virtualenv because it is backwards compatible and faster than venv)    
 `pip install virtualenv`  
-`python -m virtualenv -p="$env:USERPROFILE\AppData\Local\Programs\Python\Python310\python.exe" sample`
+`python -m virtualenv -p="$env:USERPROFILE\AppData\Local\Programs\Python\Python310\python.exe" sample`  
 `virtualenv sample`  
 <br/>
 Activate  
