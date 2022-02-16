@@ -1,4 +1,4 @@
-# Python Setup
+### Python Setup
 _to run virtualenvironments in powershell we need to amend powershell settings_
 `Ctrl + ,`
 ensure you are in the "User" settings.json and not the "Workspace" and then open settings.json as a file (top right)  
