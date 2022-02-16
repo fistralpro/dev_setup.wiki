@@ -16,11 +16,10 @@
 └─ requirements.txt  
 ```
 
-to make the src/my_app accessible I add the following to the test file  
-```
-import os, sys  
-sys.path.insert(0, './src/my_app')   #<-- I don't like this
-```
+~to make the src/my_app accessible I add the following to the test file~   
+~`import os, sys`~  
+~`sys.path.insert(0, './src/my_app')   #<-- I don't like this`~    
+__no need to do this, see [here](https://github.com/fistralpro/dev_setup/wiki/Python-Project-Setup) paying attention to setting PYTHONPATH and the package/class import__
 
 # unittest
 
