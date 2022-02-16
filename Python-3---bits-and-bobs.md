@@ -1,4 +1,5 @@
-* variables are camel_case
+* variables are camel_case  
+* [PEP8](https://www.python.org/dev/peps/pep-0008/#package-and-module-names)
 
 # code structure
 ```
