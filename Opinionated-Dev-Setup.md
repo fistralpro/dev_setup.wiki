@@ -22,6 +22,7 @@ I'd love a mac for performance reasons, but until the M chip has docker support 
 [git extensions](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)git  
 ### Python IDE:   
 [VSCode](https://code.visualstudio.com/download)  
+**[Setup Powershell too!](https://github.com/fistralpro/dev_setup/wiki/VSCode-Setup)**
   
 **Suggested Extensions**  
 [Microsoft Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python): Official  
