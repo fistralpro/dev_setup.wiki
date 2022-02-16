@@ -23,13 +23,14 @@ install
 
 ### VirtualEnv (from powershell or vscode terminal)
 For safety lets create a VirtualEnvironment to locally run Python (_sample will be the name of our virtualenv_)  
+**(Warning powershell settings in vscode must be set or this wont work and won't error)**  
 (we user virtualenv because it is backwards compatible and faster than venv)    
 `pip install virtualenv`  
 `python -m virtualenv -p="$env:USERPROFILE\AppData\Local\Programs\Python\Python310\python.exe" sample`  
 `virtualenv sample`  
 <br/>
 Activate  
-`sample\Scripts\activate.bat`  
+`sample\Scripts\activate`  
 <br/>
 We can upgrade pip
 `py -m pip install --upgrade pip`  
