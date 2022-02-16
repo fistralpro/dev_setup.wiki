@@ -6,6 +6,7 @@
 
 * [python.land](https://python.land/python-tutorial): Beginners guide
 * [miguelgrinberg](https://blog.miguelgrinberg.com/index): Home of the flask mega tutorial
+* [pytest on github](https://github.com/pytest-dev/pytest): nicely done python
 
 # HTML/CSS Javascript
 * [https://alistapart.com/](https://alistapart.com/articles/): Great resource for front end  
