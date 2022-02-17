@@ -67,4 +67,10 @@ use an module that scans the imports and makes an optimised one
 `pip install pipreqs`  
 `pipreqs --force --encoding=utf-8 ./ `  <-- --force is optional
 
+# PYTHONPATH
+If you think the PythonPath isn't right (especially from within IDE) at the top of the .py file you wish to run:
+```
+import sys
+print(sys.path)
+```
  
