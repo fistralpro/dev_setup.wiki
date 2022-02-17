@@ -29,8 +29,9 @@ lets create a students package in src  and a corresponding test
 `touch .\src\students\student.py`  
 `touch .\tests\test_student.py`  
 `echo PYTHONPATH=src > .env`    <-- this will be used for setting a pythonpath used by any extensions
+__if touch doesn't work it may be because wsl2 isn't installed TODO check__
 
-We need to enable the pythonpath file so our .vscode/launch.json needs the cwd directory and the env file explicitlt set  
+We need to enable the pythonpath file so our .vscode/launch.json needs the cwd directory and the env file explicitly set (launch.json is created when you hit the run/debug icon on the left).  Edit it to the below  
 ```
 {
     "version": "0.2.0",
