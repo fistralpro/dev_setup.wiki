@@ -22,7 +22,7 @@ install
 <br />
 
 *Script execution in terminal issues*
-in settings.jsonn you need to let the terminal know it can bypass the execution policy.  
+in settings.json you need to let the terminal know it can bypass the execution policy.  
 My user settings.json has the following entry to get around that  
 ```
 {
@@ -34,7 +34,13 @@ My user settings.json has the following entry to get around that
         }
     }
 }
+```  
+It has a further entry to ensure the terminal  imports the pythonpath (this is so complicated)  
 ```
+    "terminal.integrated.env.windows": {"PYTHONPATH": "${workspaceFolder}/src"},
+```
+
+
 
 ### VirtualEnv (from powershell or vscode terminal)
 For safety lets create a VirtualEnvironment to locally run Python (_sample will be the name of our virtualenv_)  
