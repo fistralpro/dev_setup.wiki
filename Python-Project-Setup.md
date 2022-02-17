@@ -112,7 +112,7 @@ if __name__ == '__main__':
     unittest.main()
 ```
 
-to get run this file we are going to need to add the syspath of the
+now we can use the python debugger
 
 
 
