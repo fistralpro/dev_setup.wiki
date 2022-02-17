@@ -32,8 +32,7 @@ My user settings.json has the following entry to get around that
             "icon": "terminal-powershell",
             "args": ["-ExecutionPolicy", "Bypass"]
         }
-    },
-    ... snip ...
+    }
 }
 ```
 
