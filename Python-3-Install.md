@@ -21,6 +21,22 @@ install
 `py get-pip.py`
 <br />
 
+*Script execution in terminal issues*
+in settings.jsonn you need to let the terminal know it can bypass the execution policy.  
+My user settings.json has the following entry to get around that  
+```
+{
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell",
+            "args": ["-ExecutionPolicy", "Bypass"]
+        }
+    },
+    ... snip ...
+}
+```
+
 ### VirtualEnv (from powershell or vscode terminal)
 For safety lets create a VirtualEnvironment to locally run Python (_sample will be the name of our virtualenv_)  
 **(Warning powershell settings in vscode must be set or this wont work and won't error)**  
