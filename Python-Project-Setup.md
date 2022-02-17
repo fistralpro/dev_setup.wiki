@@ -31,7 +31,8 @@ lets create a students package in src  and a corresponding test
 `echo PYTHONPATH=src > .env`    <-- this will be used for setting a pythonpath used by any extensions
 
 We need to enable the pythonpath file so our .vscode/launch.json needs the cwd directory and the env file explicitlt set  
-```{
+```
+{
     "version": "0.2.0",
     "configurations": [
         {
