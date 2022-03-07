@@ -12,14 +12,15 @@ I'd love a mac for performance reasons, but until the M chip has docker support 
 ## IDEs
 
 ### Java IDE:   
-[VSCode](https://code.visualstudio.com/download)  
+~~[VSCode](https://code.visualstudio.com/download)~~  
+[IntelliJ](https://www.jetbrains.com/idea/)
   
 **Suggested Extensions**  
-[ExtensionPack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack): Suite of Java extensions  
-[Java IDE](https://marketplace.visualstudio.com/items?itemName=YouMayCallMeV.vscode-java-saber): Eclipse alike features (e.g. generate getters & setters)  
-[Spring Boot Extension Pack](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-boot-dev-pack): Collection of extensions for developing  and deploying Spring Boot Application  
-[SonarLint](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode): Security Code analysis and bug alert  
-[git extensions](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)git  
+~~[ExtensionPack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack): Suite of Java extensions~~  
+~~[Java IDE](https://marketplace.visualstudio.com/items?itemName=YouMayCallMeV.vscode-java-saber): Eclipse alike features (e.g. generate getters & setters)~~  
+~~[Spring Boot Extension Pack](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-boot-dev-pack): Collection of extensions for developing  and deploying Spring Boot Application~~  
+~~[SonarLint](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode): Security Code analysis and bug alert~~  
+~~[git extensions](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)git~~  
 ### Python IDE: 
 _[Python Language](https://www.python.org/downloads/)_     
 
@@ -50,6 +51,11 @@ _legacy development_
 [Brave](https://brave.com/):No tracking  
 [Chrome](https://www.google.co.uk/intl/en_uk/chrome/):Standards Compliant  
 [Edge](https://www.microsoft.com/en-us/edge):Because ^\\_('>')\_/^  
+
+### Browser Extensions
+Chrome based:
+* JSON Formatter
+
 
 ## Other Tooling
 [Postman](https://www.postman.com/downloads/)  
