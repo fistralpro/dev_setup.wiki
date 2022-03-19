@@ -8,3 +8,45 @@ In terminal set the the globals
 
 In terminal  
 `git init my-project-name`  
+
+
+##Working on a Repo
+__get the code__ (assume default branch is main)
+```
+git clone git@github.com:repo/project.git
+cd project
+```  
+or, __update current code__
+```
+cd leetcode-solutions
+git checkout main
+git pull
+```
+
+__create a feature branch and push it back for visibility__ (example branch feature/decription)
+```
+git branch feature/description
+git push origin feature/description
+```
+
+__do some code and commit your changes locally__ (we'll add all new files with .)
+```
+git add .
+git commit -m "my description of work done"
+```
+
+__push your changes to the remote__
+```
+git push origin feature/description
+```
+
+On successful testing they will be merged to main and then main tagged.  The branch will then be deleted.
+It is recommended you then pull down that change and delete your local branch.  
+__see which branches have been deleted__
+```
+git fetch -p
+```
+__now lets delete our feature/description branch that is still local__
+```
+git branch -d feature/description
+```
