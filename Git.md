@@ -10,7 +10,7 @@ In terminal
 `git init my-project-name`  
 
 
-##Working on a Repo
+## Working on a Repo
 __get the code__ (assume default branch is main)
 ```
 git clone git@github.com:repo/project.git
@@ -49,4 +49,17 @@ git fetch -p
 __now lets delete our feature/description branch that is still local__
 ```
 git branch -d feature/description
+```
+
+### Cheatsheet
+Show branches (q to quit)
+``` 
+//remote
+git branch -r 
+//local (no actual need for -l)
+git branch 
+//all
+git branch -a
+// details (use any flags - here we use remote)
+git show-branch -r
 ```
