@@ -23,7 +23,7 @@ git checkout main
 git pull
 ```
 
-__create a feature branch and push it back for visibility__ (example branch feature/decription)
+__create a feature branch and push it back for visibility__ (example branch feature/description)
 ```
 git branch feature/description
 git push origin feature/description
@@ -62,4 +62,11 @@ git branch
 git branch -a
 // details (use any flags - here we use remote)
 git show-branch -r
+```
+
+Switch to branch
+```
+git pull
+git checkout -b {local name} origin/{remote name}
+git checkout -b chapter6begin origin/chapter6begin
 ```
