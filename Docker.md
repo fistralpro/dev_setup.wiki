@@ -1,13 +1,31 @@
 # Common commands
-## BUILD IMAGE
-Sample images
-
+## BUILD IMAGE 
+Using [example](https://github.com/fistralpro/dev_setup/commit/64a813a7c4441d3cbb1053dec4424d70eb1906b1) dockerfile
+```
+docker build -t {typeofbuild}/{app_name} .
+docker build -t springio/mock_planefinder .
+```
 
 ## RUN CONTAINERS
-Start a new container for an image   
+Start a _new_ container for an image   
 ```
 docker run {image}
 docker run springio/mock_planefinder 
+docker run -p {host}:{docker internal} --name {human readable} {image}
+docker run -p 7634:8080 --name foo springio/foo
+```
+Start an _existing container for an image  
+```
+docker start {human readable or container id}
+docker run foo
+// or interactively - you'll need to stop it elsewhere is ctrl+c won't work
+docker run -a foo
+```
+Enter shell of running container (you'll need to identify the shell)  
+```
+docker exec -it {human readable or container id} /bin/sh
+docker exec -it foo /bin/sh
+docker exec -it foo /bin/bash
 ```
 
 ## Test images for vulnerabilities
