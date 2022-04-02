@@ -12,6 +12,6 @@ docker run springio/mock_planefinder
 
 
 ## Issues
-[Docker SNYK vulnerability scan does not work in WSL2 on alpine versions](https://docs.docker.com/engine/scan/)
+[Docker Synk does not work on WSL2 for alpine versions ](docs.docker.com/engine/scan/)
 
 
