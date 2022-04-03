@@ -35,7 +35,8 @@ docker stop mock_planefinder
 docker stop e9bd29aa56b8
 docker stop e9bd29aa56b8 6486cf29b6dd
 ```
-  
+
+
 ## Network
 List network  
 ```
@@ -48,6 +49,8 @@ docker network inspect bridge
 docker-compose -f {dockerfilename} up {further flags}
 docker-compose -f docker-compose.1.yml  up -d
 docker-compose -f docker-compose.1.yml -f docker-compose.2.yml up -d
+// changed a few things in the dockerfile
+docker-compose up --force-recreate -d
 ```
 
 
