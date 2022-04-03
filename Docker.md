@@ -28,10 +28,20 @@ docker exec -it foo /bin/sh
 docker exec -it foo /bin/bash
 ```
 
+Stop container/s
+```
+docker stop {container ID/Name}
+docker stop mock_planefinder
+docker stop e9bd29aa56b8
+docker stop e9bd29aa56b8 6486cf29b6dd
+```
+  
 ## Network
 List network  
 ```
 docker network ls
+docker network inspect {name}
+docker network inspect bridge
 ```
 
 ## Test images for vulnerabilities
