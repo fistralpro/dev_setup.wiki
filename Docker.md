@@ -43,6 +43,13 @@ docker network ls
 docker network inspect {name}
 docker network inspect bridge
 ```
+*nb: docker seems to use the folder the docker-compose file is in when setting up the network infrastructure, therefore if you move things into separate folders they behave differently to if they were in the same, with the dockerfile names being different (and started by the "-f" file by name flag)
+```
+docker-compose -f {dockerfilename} up {further flags}
+docker-compose -f docker-compose.1.yml  up -d
+docker-compose -f docker-compose.1.yml -f docker-compose.2.yml up -d
+```
+
 
 ## Test images for vulnerabilities
 ```
