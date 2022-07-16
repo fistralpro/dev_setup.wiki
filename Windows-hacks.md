@@ -7,4 +7,4 @@
 * `rmdir /s "c:\path_to_folder"` delete folders including non-empty
 
 # Resource Monitor
-
+resmon.exe
