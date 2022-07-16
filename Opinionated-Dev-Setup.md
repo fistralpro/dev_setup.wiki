@@ -1,8 +1,8 @@
 # This is an opinionated Development setup living document
 
-Currently developing on Windows 10 - this is my current setup (reference implementation)  
-You'll notice a preference for VSCode IDE; this is a performance issue.  Unless an IDE significantly increases my speed in a particular area I would rather learn one well.  Eclipse is the alternative, but it is a resource hog.
-I'd love a mac for performance reasons, but until the M chip has docker support it's not going to happen.
+Currently developing on Windows 10 Pro- this is my current setup (reference implementation)  
+~You'll notice a preference for VSCode IDE; this is a performance issue.  Unless an IDE significantly increases my speed in a particular area I would rather learn one well.  Eclipse is the alternative, but it is a resource hog.~ Now moved to IntelliJ -> it's what I use at work
+I'd love a mac for performance reasons ~but until the M chip has docker support it's not going to happen.~
 
 ## Security
 [Windows Defender](https://www.microsoft.com/en-gb/windows/comprehensive-security):Security Suite  
@@ -44,9 +44,9 @@ _Currently running WSL2 on Windows (Ubuntu)_
 [YAML](https://marketplace.visualstudi#.com/items?itemName=redhat.vscode-yaml):Yaml Editing support  
 
 _legacy development_  
-[virualbox](https://www.virtualbox.org/):Run VMS _don't forget the extension pack_  
-[vagrant](https://www.vagrantup.com/):lighterweight dev environment  
-
+~[virualbox](https://www.virtualbox.org/):Run VMS _don't forget the extension pack_  
+[vagrant](https://www.vagrantup.com/):lighterweight dev environment  ~
+The good times are over with Vagrant for me -> what was once performant is now a hassle.  Docker-compose for now.
 ## Browsers
 [Brave](https://brave.com/):No tracking  
 [Chrome](https://www.google.co.uk/intl/en_uk/chrome/):Standards Compliant  
