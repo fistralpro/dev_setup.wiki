@@ -11,3 +11,5 @@ Can be used in urls to select the right version from an appropriately named url:
 `
 $sudo curl -L "https://github.com/docker/compose/releases/download/v2.1.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 `
+
+The /etc/profile contains Linux system wide environment and other startup scripts.  
