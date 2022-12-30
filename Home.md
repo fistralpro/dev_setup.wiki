@@ -1,13 +1,8 @@
 Welcome to the dev_setup wiki!  
 
-Once you have completed the setup you will need to: 
+After setting up the dev environment outlined [here](https://github.com/fistralpro/dev_setup/blob/main/Install.md) 
 
-1. Launch XDisplay
-1. Launch Ubuntu
-1. Change file location and launch your IDE of choice:  
-```
-cd workspace\my_project
-intellij-idea-ultimate .
-```
-
-
+To code:
+Ubuntu WSL2 needs to be running
+Launch intelliJ in windows
+Make sure it isn't in a windows NT shared location
