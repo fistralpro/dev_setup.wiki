@@ -59,6 +59,7 @@ Chrome based:
 
 ## Other Tooling
 [Postman](https://www.postman.com/downloads/)  
+[DBeaver](https://dbeaver.io/download/)
 
 
 
