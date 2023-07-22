@@ -13,3 +13,7 @@ $sudo curl -L "https://github.com/docker/compose/releases/download/v2.1.1/docker
 `
 
 The /etc/profile contains Linux system wide environment and other startup scripts.  
+
+
+`lsb_release -a`
+![image](https://github.com/fistralpro/dev_setup/assets/80547781/58fef777-d41e-45d7-aafd-2b43517c373b)
