@@ -10,4 +10,6 @@ Always a tradeoff between cost complexity and speed so I decided to go with the 
 
 https://blog.sonatype.com/sonatype-nexus-installation-using-docker
 
+https://help.sonatype.com/repomanager3/planning-your-implementation/backup-and-restore
+
 https://hub.docker.com/r/sonatype/nexus/
