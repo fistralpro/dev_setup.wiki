@@ -29,4 +29,9 @@ We can restore a backup with:
 wsl --import Ubuntu . my_backup.tar
 ```
 
-no actual root, just use sudo or Open Ubuntu via windows app
+no actual root, just use sudo:  
+```
+sudo su
+```
+(it typically set unsecure passwords to __password__)
+ or Open Ubuntu via windows app
