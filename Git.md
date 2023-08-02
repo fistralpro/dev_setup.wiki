@@ -6,8 +6,9 @@ In terminal set the the globals
 ```
 git config --global user.name "fistralpro"  
 git config --global user.email "fistralpro@example.com"
-git config --global core.autocrlf false
+git config --global core.autocrlf input
 ```
+we use input as autocrlf as we don't care about windows crlf - we work in wsl2 and linux -> any windows tools will need to respect that
 
 In terminal  
 `git init my-project-name`  
