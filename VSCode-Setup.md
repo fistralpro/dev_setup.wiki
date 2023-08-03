@@ -1,8 +1,8 @@
 ### Recommended Extensions
 #### Ubuntu
-Docker
-Git Graph
-Git History
+* Docker
+* Git Graph
+* Git History
 
 ### Python Setup
 _to run virtualenvironments in powershell we need to amend powershell settings_
