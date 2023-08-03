@@ -4,7 +4,7 @@ After setting up the dev environment outlined [here](https://github.com/fistralp
 
 To code:
 Ubuntu WSL2 needs to be running
-Launch vscode in windows with the [wsl extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
+Launch vscode in windows with the [wsl extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
 Make sure it isn't in a windows NT shared location (so code in /home/user rather than /c/Users/user)
 
 The dev environment is for developing and building your code so install Java8, Maven etc. as you need it and point vscode to it.  
