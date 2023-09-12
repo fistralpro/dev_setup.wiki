@@ -14,6 +14,10 @@ $sudo curl -L "https://github.com/docker/compose/releases/download/v2.1.1/docker
 
 The /etc/profile contains Linux system wide environment and other startup scripts.  
 
+`lsb_release -a`  
+  
+![image](https://github.com/fistralpro/dev_setup/assets/80547781/58fef777-d41e-45d7-aafd-2b43517c373b)
+
 ## datetime drift  
 Windows hibernate can knock out the datetime of wsl.  The easiest way to fix is to install ntpdate and then update  
 ```
@@ -23,7 +27,3 @@ Then update using windows time
 ```
 sudo ntpdate time.windows.com
 ```
-
-
-`lsb_release -a`
-![image](https://github.com/fistralpro/dev_setup/assets/80547781/58fef777-d41e-45d7-aafd-2b43517c373b)
